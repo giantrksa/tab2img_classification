@@ -1,0 +1,23 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Pycache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and Models
+data_files/
+saved_models/
+*.csv
+*.pth
+*.h5
+
+# Jupyter
+.ipynb_checkpoints
